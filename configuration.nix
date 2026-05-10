@@ -1,1 +1,405 @@
-IyBFZGl0IHRoaXMgY29uZmlndXJhdGlvbiBmaWxlIHRvIGRlZmluZSB3aGF0IHNob3VsZCBiZSBpbnN0YWxsZWQgb24KIyB5b3VyIHN5c3RlbS4gIEhlbHAgaXMgYXZhaWxhYmxlIGluIHRoZSBjb25maWd1cmF0aW9uLm5peCg1KSBtYW4gcGFnZQojIGFuZCBpbiB0aGUgTml4T1MgbWFudWFsIChhY2Nlc3NpYmxlIGJ5IHJ1bm5pbmcg4oCYbml4b3MtaGVscOKAmSkuCgp7IGNvbmZpZywgcGtncywgLi4uIH06Cgp7CiAgaW1wb3J0cyA9CiAgICBbICMgSW5jbHVkZSB0aGUgcmVzdWx0cyBvZiB0aGUgaGFyZHdhcmUgc2Nhbi4KICAgICAgLi9oYXJkd2FyZS1jb25maWd1cmF0aW9uLm5peAogICAgXTsKCiAgIyBCb290bG9hZGVyLgogIGJvb3QubG9hZGVyLnN5c3RlbWQtYm9vdC5lbmFibGUgPSB0cnVlOwogIGJvb3QubG9hZGVyLmVmaS5jYW5Ub3VjaEVmaVZhcmlhYmxlcyA9IHRydWU7CiAgYm9vdC5sb2FkZXIuc3lzdGVtZC1ib290LmNvbmZpZ3VyYXRpb25MaW1pdCA9IDU7CgpuaXguZ2MuYXV0b21hdGljID0gdHJ1ZTsKbml4LmdjLmRhdGVzID0gIndlZWtseSI7Cm5peC5nYy5vcHRpb25zID0gIi0tZGVsZXRlLW9sZGVyLXRoYW4gMzBkIjsKCiAgI2Jvb3Qua2VybmVsUGFja2FnZXMgPSBwa2dzLmxpbnV4UGFja2FnZXNfbGF0ZXN0OwogICMgYm9vdC5rZXJuZWxQYWNrYWdlcyA9IHBrZ3MubGludXhQYWNrYWdlc182XzEyOwoKICBuZXR3b3JraW5nLmhvc3ROYW1lID0gIm5peG9zIjsgIyBEZWZpbmUgeW91ciBob3N0bmFtZS4KICAjIG5ldHdvcmtpbmcud2lyZWxlc3MuZW5hYmxlID0gdHJ1ZTsgICMgRW5hYmxlcyB3aXJlbGVzcyBzdXBwb3J0IHZpYSB3cGFfc3VwcGxpY2FudC4KCiAgIyBDb25maWd1cmUgbmV0d29yayBwcm94eSBpZiBuZWNlc3NhcnkKICAjIG5ldHdvcmtpbmcucHJveHkuZGVmYXVsdCA9ICJodHRwOi8vdXNlcjpwYXNzd29yZEBwcm94eTpwb3J0LyI7CiAgIyBuZXR3b3JraW5nLnByb3h5Lm5vUHJveHkgPSAiMTI3LjAuMC4xLGxvY2FsaG9zdCxpbnRlcm5hbC5kb21haW4iOwoKICAjIEVuYWJsZSBuZXR3b3JraW5nCiAgbmV0d29ya2luZy5uZXR3b3JrbWFuYWdlci5lbmFibGUgPSB0cnVlOwoKICAjIFNldCB5b3VyIHRpbWUgem9uZS4KICB0aW1lLnRpbWVab25lID0gIkV1cm9wZS9NYWRyaWQiOwoKICAjIFNlbGVjdCBpbnRlcm5hdGlvbmFsaXNhdGlvbiBwcm9wZXJ0aWVzLgogIGkxOG4uZGVmYXVsdExvY2FsZSA9ICJlc19FUy5VVEYtOCI7CgogIGkxOG4uZXh0cmFMb2NhbGVTZXR0aW5ncyA9IHsKICAgIExDX0FERFJFU1MgPSAiZXNfRVMuVVRGLTgiOwogICAgTENfSURFTlRJRklDQVRJT04gPSAiZXNfRVMuVVRGLTgiOwogICAgTENfTUVBU1VSRU1FTlQgPSAiZXNfRVMuVVRGLTgiOwogICAgTENfTU9ORVRBUlkgPSAiZXNfRVMuVVRGLTgiOwogICAgTENfTkFNRSA9ICJlc19FUy5VVEYtOCI7CiAgICBMQ19OVU1FUklDID0gImVzX0VTLlVURi04IjsKICAgIExDX1BBUEVSID0gImVzX0VTLlVURi04IjsKICAgIExDX1RFTEVQSE9ORSA9ICJlc19FUy5VVEYtOCI7CiAgICBMQ19USU1FID0gImVzX0VTLlVURi04IjsKICB9OwoKICAjIEVuYWJsZSB0aGUgWDExIHdpbmRvd2luZyBzeXN0ZW0uCiAgIyBZb3UgY2FuIGRpc2FibGUgdGhpcyBpZiB5b3UncmUgb25seSB1c2luZyB0aGUgV2F5bGFuZCBzZXNzaW9uLgogIHNlcnZpY2VzLnhzZXJ2ZXIuZW5hYmxlID0gdHJ1ZTsKICBzZXJ2aWNlcy54c2VydmVyLnZpZGVvRHJpdmVycyA9IFsgIm52aWRpYSIgXTsKCiAgIyBFbmFibGUgdGhlIEtERSBQbGFzbWEgRGVza3RvcCBFbnZpcm9ubWVudC4KICBzZXJ2aWNlcy5kaXNwbGF5TWFuYWdlci5zZGRtLmVuYWJsZSA9IHRydWU7CiAgc2VydmljZXMuZGVza3RvcE1hbmFnZXIucGxhc21hNi5lbmFibGUgPSB0cnVlOwoKIHNlcnZpY2VzLmRpc3BsYXlNYW5hZ2VyID0gewoKICBkZWZhdWx0U2Vzc2lvbiA9ICJwbGFzbWEiOyAjIHVzYSBXYXlsYW5kIHBvciBkZWZlY3RvCn07CgoKCnByb2dyYW1zLmh5cHJsYW5kID0gewogIGVuYWJsZSA9IHRydWU7CiAgeHdheWxhbmQuZW5hYmxlID0gdHJ1ZTsgIyBwZXJtaXRlIGFwcHMgWDExIGNvbW8gU3RlYW0sIERpc2NvcmQsIGV0Yy4KfTsKCgoKCiAgIyBDb25maWd1cmUga2V5bWFwIGluIFgxMQpzZXJ2aWNlcy54c2VydmVyLnhrYiA9IHsKICAgICMgVGVjbGFkbyBVUyBjb24gc29wb3J0ZSBkZSBhY2VudG9zIHkgY2FyYWN0ZXJlcyBlc3BlY2lhbGVzCiAgICBsYXlvdXQgPSAidXMiOwogICAgdmFyaWFudCA9ICJpbnRsIjsKCiAgICAjIFRlY2xhIENvbXBvc2UgPSBBbHRHciAoUmlnaHQgQWx0KQogICAgIyBEZXNkZSBhaMOtIHBvZHLDoXMgaGFjZXIgY29tYmluYWNpb25lcyBwYXJhIMK3LCDDpywgZXRjLgogICAgb3B0aW9ucyA9ICJjb21wb3NlOnJhbHQiOwp9OwojIGhhcmR3YXJlLmdyYXBoaWNzLmVuYWJsZSA9IHRydWU7CgpoYXJkd2FyZS5udmlkaWEgPSB7CiAgbW9kZXNldHRpbmcuZW5hYmxlID0gdHJ1ZTsKICBudmlkaWFTZXR0aW5ncyA9IHRydWU7CiAgb3BlbiA9IHRydWU7ICMgZHJpdmVyIHByb3BpZXRhcmlvIChtZWpvciBjb21wYXRpYmlsaWRhZCkKICBwYWNrYWdlID0gY29uZmlnLmJvb3Qua2VybmVsUGFja2FnZXMubnZpZGlhUGFja2FnZXMucHJvZHVjdGlvbjsKICBudmlkaWFQZXJzaXN0ZW5jZWQgPSB0cnVlOwp9OwoKaGFyZHdhcmUuZ3JhcGhpY3MgPSB7CiAgZW5hYmxlID0gdHJ1ZTsKICBlbmFibGUzMkJpdCA9IHRydWU7Cn07CgoKCmVudmlyb25tZW50LnNlc3Npb25WYXJpYWJsZXMgPSB7CiAgICBYS0JfREVGQVVMVF9MQVlPVVQgPSAidXMiOwogIFhLQl9ERUZBVUxUX1ZBUklBTlQgPSAiaW50bCI7CiAgWEtCX0RFRkFVTFRfT1BUSU9OUyA9ICJjb21wb3NlOnJhbHQiOwoKfTsKICBoYXJkd2FyZS5lbmFibGVBbGxGaXJtd2FyZSA9IHRydWU7CiAgaGFyZHdhcmUuYmx1ZXRvb3RoLmVuYWJsZSA9IHRydWU7CiAgc2VydmljZXMuYmx1ZW1hbi5lbmFibGUgPSB0cnVlOwoKCiAgIyBDb25maWd1cmUgY29uc29sZSBrZXltYXAKICBjb25zb2xlLmtleU1hcCA9ICJlbiI7CgogICMgRW5hYmxlIENVUFMgdG8gcHJpbnQgZG9jdW1lbnRzLgpzZXJ2aWNlcy5wcmludGluZyA9IHsKICBlbmFibGUgPSB0cnVlOwogICBkcml2ZXJzID0gd2l0aCBwa2dzOyBbCiAgICBocGxpcAogICAgY3Vwcy1maWx0ZXJzCiAgICBnaG9zdHNjcmlwdAogICAgZm9vbWF0aWMtZmlsdGVycwogICAgZ3V0ZW5wcmludAogIF07Cn07CgpzZXJ2aWNlcy5hdmFoaSA9IHsKICBlbmFibGUgPSB0cnVlOwogIG5zc21kbnMgPSB0cnVlOwogICBvcGVuRmlyZXdhbGwgPSB0cnVlOwp9OwoKCiAgIyBFbmFibGUgc291bmQgd2l0aCBwaXBld2lyZS4KICBzZXJ2aWNlcy5wdWxzZWF1ZGlvLmVuYWJsZSA9IGZhbHNlOwogIHNlY3VyaXR5LnJ0a2l0LmVuYWJsZSA9IHRydWU7CiAgc2VydmljZXMucGlwZXdpcmUgPSB7CiAgICBlbmFibGUgPSB0cnVlOwogICAgYWxzYS5lbmFibGUgPSB0cnVlOwogICAgYWxzYS5zdXBwb3J0MzJCaXQgPSB0cnVlOwogICAgcHVsc2UuZW5hYmxlID0gdHJ1ZTsKICAgICMgSWYgeW91IHdhbnQgdG8gdXNlIEpBQ0sgYXBwbGljYXRpb25zLCB1bmNvbW1lbnQgdGhpcwogICAgI2phY2suZW5hYmxlID0gdHJ1ZTsKCiAgICAjIHVzZSB0aGUgZXhhbXBsZSBzZXNzaW9uIG1hbmFnZXIgKG5vIG90aGVycyBhcmUgcGFja2FnZWQgeWV0IHNvIHRoaXMgaXMgZW5hYmxlZCBieSBkZWZhdWx0LAogICAgIyBubyBuZWVkIHRvIHJlZGVmaW5lIGl0IGluIHlvdXIgY29uZmlnIGZvciBub3cpCiAgICAjbWVkaWEtc2Vzc2lvbi5lbmFibGUgPSB0cnVlOwogIH07CgoKCiAgIyBEZWZpbmUgYSB1c2VyIGFjY291bnQuIERvbid0IGZvcmdldCB0byBzZXQgYSBwYXNzd29yZCB3aXRoIOKAmHBhc3N3ZOKAmS4KICB1c2Vycy51c2Vycy5hbmdlbCA9IHsKICAgIGlzTm9ybWFsVXNlciA9IHRydWU7CiAgICBkZXNjcmlwdGlvbiA9ICJhbmdlbCI7CiAgICAgIHNoZWxsID0gcGtncy56c2g7CiAgICBleHRyYUdyb3VwcyA9IFsgIm5ldHdvcmttYW5hZ2VyIiAid2hlZWwiICJscCIgXTsKICAgIHBhY2thZ2VzID0gd2l0aCBwa2dzOyBbCiAgICAgIGtkZVBhY2thZ2VzLmthdGUKICAgICAgIG1lc2EtZGVtb3MgICAgICAjIGdseGluZm8gLyBnbHhnZWFycwogIHBjaXV0aWxzICAgICAgICAjIGxzcGNpCiAgdXNidXRpbHMgICAgICAgICMgbHN1c2IKICAgICMgIHRodW5kZXJiaXJkCiAgICBnb29nbGUtY2hyb21lCiAgICBdOwogIH07CgogICMgRW5hYmxlIGF1dG9tYXRpYyBsb2dpbiBmb3IgdGhlIHVzZXIuCiAgc2VydmljZXMuZGlzcGxheU1hbmFnZXIuYXV0b0xvZ2luLmVuYWJsZSA9IGZhbHNlOwogICMgc2VydmljZXMuZGlzcGxheU1hbmFnZXIuYXV0b0xvZ2luLnVzZXIgPSAiYW5nZWwiOwoKIAogICMgSW5zdGFsbCBmaXJlZm94LgogIHByb2dyYW1zLmZpcmVmb3guZW5hYmxlID0gdHJ1ZTsKCiAgIyBBbGxvdyB1bmZyZWUgcGFja2FnZXMKICBuaXhwa2dzLmNvbmZpZy5hbGxvd1VuZnJlZSA9IHRydWU7CiAgICBuaXggPSB7CiAgICBzZXR0aW5ncyA9IHsKCiAgICAgIGV4cGVyaW1lbnRhbC1mZWF0dXJlcyA9IFsgIm5peC1jb21tYW5kIiAiZmxha2VzIiBdOwoKICB9OwogICAgfTsKICAjIExpc3QgcGFja2FnZXMgaW5zdGFsbGVkIGluIHN5c3RlbSBwcm9maWxlLiBUbyBzZWFyY2gsIHJ1bjoKICAjICQgbml4IHNlYXJjaCB3Z2V0CiAgZW52aXJvbm1lbnQuc3lzdGVtUGFja2FnZXMgPSB3aXRoIHBrZ3M7IFsKICAgIHZ1bGthbi10b29scyAgICAgICAgIyB2dWxrYW5pbmZvCiAgdnVsa2FuLWxvYWRlcgogIG52aWRpYS12YWFwaS1kcml2ZXIgIyBWQUFQSSBjb21wYXRpYmxlIGNvbiBOVklESUEKICBsaWJ2YQogIGxpYnZkcGF1CiAgbGlidmRwYXUtdmEtZ2wKICBtZXNhLWRlbW9zICAgICAgICAgICMgZ2x4aW5mbyAvIGdseGdlYXJzCiAgYnJhdmUKICBjaHJvbWl1bQogIHdheXBhcGVyCiAgIGh5cHJwYXBlciAgICMgZm9uZG8gZGUgcGFudGFsbGEKICBoeXBybG9jayAgICAjIGxvY2tzY3JlZW4KICBoeXByaWRsZSAgICAjIGlkbGUvc2xlZXAgaGFuZGxpbmcKc3dheW5vdGlmaWNhdGlvbmNlbnRlcgogICMgV2F5bGFuZCB0b29scwogIHdsLWNsaXBib2FyZCAgICAgIyBjb3BpYXIvcGVnYXIKICB3bHItcmFuZHIgICAgICAgICMgZ2VzdGlvbmFyIG1vbml0b3JlcwogIGdyaW0gc2x1cnAgICAgICAgIyBjYXB0dXJhcyBkZSBwYW50YWxsYQogIHdsLWdhbW1hY3RsICAgICAgIyBicmlsbG8gY29sb3IKICB3YXliYXIgICAgICAgICAgICMgYmFycmEgc3VwZXJpb3IKICB3b2ZpICAgICAgICAgICAgICMgbGF1bmNoZXIgZGUgYXBwcwogIHJvZmkgICAgIyBhbHRlcm5hdGl2YSBhIHdvZmkKZmFzdGZldGNoCiAgIyBVdGlsaWRhZGVzCiAga2l0dHkgICAgICAgICAgICAjIHRlcm1pbmFsCiAgYnJpZ2h0bmVzc2N0bAogIGdpdAogIGJ0b3AKICBjYXZhCiAgaHlwcgogdGhlbWVjaGFuZ2VyCiAgbGlic0ZvclF0NS5xdDVjdAogIHF0NlBhY2thZ2VzLnF0NmN0CiAgc3dhcHB5CiAgd2FsbHVzdAogIHdsb2dvdXQKICB2c2NvZGUKICB3YXlkcm9pZAogICN2c2NvZGUuZmhzCiAgdW56aXAKICBud2ctbG9vawogIGltYWdlbWFnaWNrCiAgIHdhc2lzdGxvcwogICBwYXZ1Y29udHJvbAogICBwb2xraXRfZ25vbWUKICAgbWFrbwogICBzd3d3CiAgICBzd2F5bG9jay1lZmZlY3RzCiAgZ251dGFyCiAgbm9kZWpzXzIwCiAgbXB2CiAganEKICB3ZXp0ZXJtCiAgIGxlZGdlci1saXZlLWRlc2t0b3AKICAgIGFwcGltYWdlLXJ1bgogICAgc25hcHBlcgogICAgZ2xhbmNlcwogICAgCiAgCiAgYmMKICBsaWJub3RpZnkKICAjICB2aW0gIyBEbyBub3QgZm9yZ2V0IHRvIGFkZCBhbiBlZGl0b3IgdG8gZWRpdCBjb25maWd1cmF0aW9uLm5peCEgVGhlIE5hbm8gZWRpdG9yIGlzIGFsc28gaW5zdGFsbGVkIGJ5IGRlZmF1bHQuCiAgIyAgd2dldAogIF07CiBib290LmJsYWNrbGlzdGVkS2VybmVsTW9kdWxlcyA9IFsgIm5vdXZlYXUiICJhbWRncHUiICJyYWRlb24iIF07CgogICAgc2VydmljZXMgPSB7CiAgICB1ZGV2LnBhY2thZ2VzID0gd2l0aCBwa2dzOyBbCiAgICAgIGxlZGdlci11ZGV2LXJ1bGVzCgogICAgICAjIHBvdGVudGlhbGx5IGV2ZW4gbW9yZSBpZiB5b3UgbmVlZCB0aGVtCiAgICBdOwogIH07CnhkZy5wb3J0YWwgPSB7CiAgZW5hYmxlID0gdHJ1ZTsKICBjb25maWcuY29tbW9uLmRlZmF1bHQgPSAiaHlwcmxhbmQiOwogIGV4dHJhUG9ydGFscyA9IFsKICAgIHBrZ3MueGRnLWRlc2t0b3AtcG9ydGFsLWh5cHJsYW5kCiAgICBwa2dzLmtkZVBhY2thZ2VzLnhkZy1kZXNrdG9wLXBvcnRhbC1rZGUKICBdOwp9OwoKIHNlY3VyaXR5LnBhbS5zZXJ2aWNlcy5sb2dpbi5rd2FsbGV0LmVuYWJsZSA9IHRydWU7CnNlY3VyaXR5LnBhbS5zZXJ2aWNlcy5zZGRtLmt3YWxsZXQuZW5hYmxlID0gdHJ1ZTsKCiBmb250cy5wYWNrYWdlcyA9IHdpdGggcGtnczsgWwoKICAgIG5vdG8tZm9udHMKICAgIGZpcmEtY29kZQogIG5vdG8tZm9udHMtY2prLXNhbnMKICAgIGpldGJyYWlucy1tb25vCiAgICBmb250LWF3ZXNvbWUKICAgIyhuZXJkZm9udHMub3ZlcnJpZGUgeyBmb250cyA9IFsgIkpldEJyYWluc01vbm8iIF07IH0pCiAgICAjcGtncy5uZXJkLWZvbnRzLkpldEJyYWlucy1Nb25vCiAgICBuZXJkLWZvbnRzLmpldGJyYWlucy1tb25vCiAgXTsKCiAgICBwcm9ncmFtcyA9IHsKICAgICAgICB0aHVuYXIuZW5hYmxlID0gdHJ1ZTsKICAgIHRodW5hci5wbHVnaW5zID0gd2l0aCBwa2dzLnhmY2U7IFsKICAgICAgZXhvCiAgICAgIG1vdXNlcGFkCiAgICAgIHRodW5hci1hcmNoaXZlLXBsdWdpbgogICAgICB0aHVuYXItdm9sbWFuCiAgICAgIHR1bWJsZXIKICAgIF07CgogICAgenNoID0gewogICAgICBlbmFibGUgPSB0cnVlOwogICAgICBlbmFibGVDb21wbGV0aW9uID0gdHJ1ZTsKICAgICAgYXV0b3N1Z2dlc3Rpb25zLmVuYWJsZSA9IHRydWU7CiAgICAgIHN5bnRheEhpZ2hsaWdodGluZy5lbmFibGUgPSB0cnVlOwogICAgICBwcm9tcHRJbml0ID0gInNvdXJjZSAke3BrZ3MuenNoLXBvd2VybGV2ZWwxMGt9L3NoYXJlL3pzaC1wb3dlcmxldmVsMTBrL3Bvd2VybGV2ZWwxMGsuenNoLXRoZW1lIjsKICAgICAgb2hNeVpzaCA9IHsKICAgICAgICBlbmFibGUgPSB0cnVlOwogICAgICAgIHBsdWdpbnMgPSBbICJnaXQiICAgXTsKICAgICAgICB0aGVtZSA9ICJyb2JieXJ1c3NlbGwiOwogICAgICB9OwoKICAgIH07CiAgICAgfTsKCiMgcmHDrXogZW4gQApmaWxlU3lzdGVtcy4iLyIgPSB7CiAgZGV2aWNlID0gIi9kZXYvZGlzay9ieS11dWlkLzFjYzk2NDYzLTNlODYtNDA3Mi04ZDMzLWE1ZmVjZjQzOWE5YSI7CiAgZnNUeXBlID0gImJ0cmZzIjsKICBvcHRpb25zID0gWyAic3Vidm9sPUAiICJjb21wcmVzcz16c3RkIiAibm9hdGltZSIgInNwYWNlX2NhY2hlPXYyIiAgIF07Cn07CgojIC9ob21lIGVuIEBob21lCmZpbGVTeXN0ZW1zLiIvaG9tZSIgPSB7CiAgZGV2aWNlID0gIi9kZXYvZGlzay9ieS11dWlkLzFjYzk2NDYzLTNlODYtNDA3Mi04ZDMzLWE1ZmVjZjQzOWE5YSI7CiAgZnNUeXBlID0gImJ0cmZzIjsKICBvcHRpb25zID0gWyAic3Vidm9sPUBob21lIiAiY29tcHJlc3M9enN0ZCIgIm5vYXRpbWUiICAgXTsKfTsKCiMgb3BjaW9uYWw6IHByb3llY3RvcyBlbiBzdWJ2b2wgc2VwYXJhZG8KZmlsZVN5c3RlbXMuIi9ob21lL2FuZ2VsL3Byb3llY3RvcyIgPSB7CiAgZGV2aWNlID0gIi9kZXYvZGlzay9ieS11dWlkLzFjYzk2NDYzLTNlODYtNDA3Mi04ZDMzLWE1ZmVjZjQzOWE5YSI7CiAgZnNUeXBlID0gImJ0cmZzIjsKICBvcHRpb25zID0gWyAic3Vidm9sPUBwcm95ZWN0b3MiICJjb21wcmVzcz16c3RkIiAibm9hdGltZSIgXTsKfTsKCiMgQ29uZmlndXJhY2nDs24gZGUgU25hcHBlciBwYXJhIC9ob21lCiMgQ29uZmlndXJhY2nDs24gZGUgU25hcHBlciBwYXJhIC9ob21lCnNlcnZpY2VzLnNuYXBwZXIgPSB7CiAgIyBBY3RpdmEgbG9zIHRpbWVycyBkZSBzeXN0ZW1kIHF1ZSBoYWNlbiBsYXMgY29waWFzIGF1dG9tw6F0aWNhcwogIHNuYXBzaG90SW50ZXJ2YWwgPSAiaG91cmx5IjsgICMgbGFuemEgc25hcHBlci10aW1lbGluZSBjYWRhIGhvcmEKICBjbGVhbnVwSW50ZXJ2YWwgID0gIjFkIjsgICAgICAjIGxhbnphIHNuYXBwZXItY2xlYW51cCB1bmEgdmV6IGFsIGTDrWEKCiAgY29uZmlncyA9IHsKICAgIHJvb3QgPSB7CiAgICAgICMgU25hcHNob3RzIGRlIGxhIHJhw616IChAIG1vbnRhZG8gZW4gLykKICAgICAgU1VCVk9MVU1FICAgICAgICA9ICIvIjsKICAgICAgQUxMT1dfVVNFUlMgICAgICA9IFsgImFuZ2VsIiBdOyAgIyBwYXJhIHBvZGVyIGhhY2VyIGBzbmFwcGVyIGxpc3RgIHNpbiBzdWRvCiAgICAgIFRJTUVMSU5FX0NSRUFURSAgPSB0cnVlOwogICAgICBUSU1FTElORV9DTEVBTlVQID0gdHJ1ZTsKCiAgICAgICMgTMOtbWl0ZXMgZGUgdGltZWxpbmUgKGFqdXN0YSBhIHR1IGd1c3RvKQogICAgICBUSU1FTElORV9MSU1JVF9IT1VSTFkgID0gIjQiOwogICAgICBUSU1FTElORV9MSU1JVF9EQUlMWSAgID0gIjciOwogICAgICBUSU1FTElORV9MSU1JVF9XRUVLTFkgID0gIjAiOwogICAgICBUSU1FTElORV9MSU1JVF9NT05USExZID0gIjAiOwogICAgICBUSU1FTElORV9MSU1JVF9ZRUFSTFkgID0gIjAiOwogICAgfTsKICB9Owp9OwoKCmZpbGVTeXN0ZW1zLiIvLnNuYXBzaG90cyIgPSB7CiAgZGV2aWNlID0gIi9kZXYvZGlzay9ieS11dWlkLzFjYzk2NDYzLTNlODYtNDA3Mi04ZDMzLWE1ZmVjZjQzOWE5YSI7CiAgZnNUeXBlID0gImJ0cmZzIjsKICBvcHRpb25zID0gWyAic3Vidm9sPUAvLnNuYXBzaG90cyIgImNvbXByZXNzPXpzdGQiICJub2F0aW1lIiBdOwp9OwoKICAjIENvbmZpZ3VyYWNpw7NuIGRlIFpyYW1Td2FwCiAgenJhbVN3YXAgPSB7CiAgICBlbmFibGUgPSB0cnVlOwogICAgYWxnb3JpdGhtID0gInpzdGQiOwogICAgbWVtb3J5UGVyY2VudCA9IDI1OyAgICMgfjE2IEdCIGVmZWN0aXZvczsgYWp1c3RhIDEw4oCTMjUlCgogIH07CgogIHN3YXBEZXZpY2VzID0gWyBdOwoKCiAgIyBPcGVuIHBvcnRzIGluIHRoZSBmaXJld2FsbC4KICAjIG5ldHdvcmtpbmcuZmlyZXdhbGwuYWxsb3dlZFRDUFBvcnRzID0gWyAuLi4gXTsKICAjIG5ldHdvcmtpbmcuZmlyZXdhbGwuYWxsb3dlZFVEUFBvcnRzID0gWyAuLi4gXTsKICAjIE9yIGRpc2FibGUgdGhlIGZpcmV3YWxsIGFsdG9nZXRoZXIuCiAgIyBuZXR3b3JraW5nLmZpcmV3YWxsLmVuYWJsZSA9IGZhbHNlOwoKICAjIFRoaXMgdmFsdWUgZGV0ZXJtaW5lcyB0aGUgTml4T1MgcmVsZWFzZSBmcm9tIHdoaWNoIHRoZSBkZWZhdWx0CiAgIyBzZXR0aW5ncyBmb3Igc3RhdGVmdWwgZGF0YSwgbGlrZSBmaWxlIGxvY2F0aW9ucyBhbmQgZGF0YWJhc2UgdmVyc2lvbnMKICAjIG9uIHlvdXIgc3lzdGVtIHdlcmUgdGFrZW4uIEl04oCYcyBwZXJmZWN0bHkgZmluZSBhbmQgcmVjb21tZW5kZWQgdG8gbGVhdmUKICAjIHRoaXMgdmFsdWUgYXQgdGhlIHJlbGVhc2UgdmVyc2lvbiBvZiB0aGUgZmlyc3QgaW5zdGFsbCBvZiB0aGlzIHN5c3RlbS4KICAjIEJlZm9yZSBjaGFuZ2luZyB0aGlzIHZhbHVlIHJlYWQgdGhlIGRvY3VtZW50YXRpb24gZm9yIHRoaXMgb3B0aW9uCiAgIyAoZS5nLiBtYW4gY29uZmlndXJhdGlvbi5uaXggb3Igb24gaHR0cHM6Ly9uaXhvcy5vcmcvbml4b3Mvb3B0aW9ucy5odG1sKS4KICBzeXN0ZW0uc3RhdGVWZXJzaW9uID0gIjI1LjA1IjsgIyBEaWQgeW91IHJlYWQgdGhlIGNvbW1lbnQ/CgogIGhhcmR3YXJlLmxlZGdlci5lbmFibGUgPSB0cnVlOwoKICAjIE5WSURJQSBDb250YWluZXIgVG9vbGtpdCBwYXJhIFN0YWJsZSBEaWZmdXNpb24KICBoYXJkd2FyZS5udmlkaWEtY29udGFpbmVyLXRvb2xraXQuZW5hYmxlID0gdHJ1ZTsKICAKICB2aXJ0dWFsaXNhdGlvbi5wb2RtYW4gPSB7CiAgICBlbmFibGUgPSB0cnVlOwogICAgZW5hYmxlTnZpZGlhID0gdHJ1ZTsKICB9OwogIHZpcnR1YWxpc2F0aW9uLndheWRyb2lkLmVuYWJsZSA9IHRydWU7CiAgbml4LnNldHRpbmdzID0gewogIG1heC1qb2JzID0gMzsKICBjb3JlcyA9IDM7Cn07Cn0K
+# Edit this configuration file to define what should be installed on
+# your system.  Help is available in the configuration.nix(5) man page
+# and in the NixOS manual (accessible by running 'nixos-help').
+
+{ config, pkgs, ... }:
+
+{
+  imports =
+    [ # Include the results of the hardware scan.
+      ./hardware-configuration.nix
+    ];
+
+  # Bootloader.
+  boot.loader.systemd-boot.enable = true;
+  boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.systemd-boot.configurationLimit = 5;
+
+nix.gc.automatic = true;
+nix.gc.dates = "weekly";
+nix.gc.options = "--delete-older-than 30d";
+
+  #boot.kernelPackages = pkgs.linuxPackages_latest;
+  # boot.kernelPackages = pkgs.linuxPackages_6_12;
+
+  networking.hostName = "nixos"; # Define your hostname.
+  # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
+
+  # Configure network proxy if necessary
+  # networking.proxy.default = "http://user:password@proxy:port/";
+  # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
+
+  # Enable networking
+  networking.networkmanager.enable = true;
+
+  # Set your time zone.
+  time.timeZone = "Europe/Madrid";
+
+  # Select internationalisation properties.
+  i18n.defaultLocale = "es_ES.UTF-8";
+
+  i18n.extraLocaleSettings = {
+    LC_ADDRESS = "es_ES.UTF-8";
+    LC_IDENTIFICATION = "es_ES.UTF-8";
+    LC_MEASUREMENT = "es_ES.UTF-8";
+    LC_MONETARY = "es_ES.UTF-8";
+    LC_NAME = "es_ES.UTF-8";
+    LC_NUMERIC = "es_ES.UTF-8";
+    LC_PAPER = "es_ES.UTF-8";
+    LC_TELEPHONE = "es_ES.UTF-8";
+    LC_TIME = "es_ES.UTF-8";
+  };
+
+  # Enable the X11 windowing system.
+  # You can disable this if you're only using the Wayland session.
+  services.xserver.enable = true;
+  services.xserver.videoDrivers = [ "nvidia" ];
+
+  # Enable the KDE Plasma Desktop Environment.
+  services.displayManager.sddm.enable = true;
+  services.desktopManager.plasma6.enable = true;
+
+ services.displayManager = {
+
+  defaultSession = "plasma"; # usa Wayland por defecto
+};
+
+
+
+programs.hyprland = {
+  enable = true;
+  xwayland.enable = true; # permite apps X11 como Steam, Discord, etc.
+};
+
+
+
+
+  # Configure keymap in X11
+services.xserver.xkb = {
+    # Teclado US con soporte de acentos y caracteres especiales
+    layout = "us";
+    variant = "intl";
+
+    # Tecla Compose = AltGr (Right Alt)
+    # Desde ahí podrás hacer combinaciones para ·, ç, etc.
+    options = "compose:ralt";
+};
+# hardware.graphics.enable = true;
+
+hardware.nvidia = {
+  modesetting.enable = true;
+  nvidiaSettings = true;
+  open = true; # driver propietario (mejor compatibilidad)
+  package = config.boot.kernelPackages.nvidiaPackages.production;
+  nvidiaPersistenced = true;
+};
+
+hardware.graphics = {
+  enable = true;
+  enable32Bit = true;
+};
+
+
+
+environment.sessionVariables = {
+    XKB_DEFAULT_LAYOUT = "us";
+  XKB_DEFAULT_VARIANT = "intl";
+  XKB_DEFAULT_OPTIONS = "compose:ralt";
+
+};
+  hardware.enableAllFirmware = true;
+  hardware.bluetooth.enable = true;
+  services.blueman.enable = true;
+
+
+  # Configure console keymap
+  console.keyMap = "en";
+
+  # Enable CUPS to print documents.
+services.printing = {
+  enable = true;
+   drivers = with pkgs; [
+    hplip
+    cups-filters
+    ghostscript
+    foomatic-filters
+    gutenprint
+  ];
+};
+
+services.avahi = {
+  enable = true;
+  nssmdns = true;
+   openFirewall = true;
+};
+
+
+  # Enable sound with pipewire.
+  services.pulseaudio.enable = false;
+  security.rtkit.enable = true;
+  services.pipewire = {
+    enable = true;
+    alsa.enable = true;
+    alsa.support32Bit = true;
+    pulse.enable = true;
+    # If you want to use JACK applications, uncomment this
+    #jack.enable = true;
+
+    # use the example session manager (no others are packaged yet so this is enabled by default,
+    # no need to redefine it in your config for now)
+    #media-session.enable = true;
+  };
+
+
+
+  # Define a user account. Don't forget to set a password with 'passwd'.
+  users.users.angel = {
+    isNormalUser = true;
+    description = "angel";
+      shell = pkgs.zsh;
+    extraGroups = [ "networkmanager" "wheel" "lp" ];
+    packages = with pkgs; [
+      kdePackages.kate
+       mesa-demos      # glxinfo / glxgears
+  pciutils        # lspci
+  usbutils        # lsusb
+    #  thunderbird
+    google-chrome
+    ];
+  };
+
+  # Enable automatic login for the user.
+  services.displayManager.autoLogin.enable = false;
+  # services.displayManager.autoLogin.user = "angel";
+
+ 
+  # Install firefox.
+  programs.firefox.enable = true;
+
+  # Allow unfree packages
+  nixpkgs.config.allowUnfree = true;
+    nix = {
+    settings = {
+
+      experimental-features = [ "nix-command" "flakes" ];
+
+  };
+    };
+  # List packages installed in system profile. To search, run:
+  # $ nix search wget
+  environment.systemPackages = with pkgs; [
+    vulkan-tools        # vulkaninfo
+  vulkan-loader
+  nvidia-vaapi-driver # VAAPI compatible con NVIDIA
+  libva
+  libvdpau
+  libvdpau-va-gl
+  mesa-demos          # glxinfo / glxgears
+  brave
+  chromium
+  waypaper
+   hyprpaper   # fondo de pantalla
+  hyprlock    # lockscreen
+  hypridle    # idle/sleep handling
+swaynotificationcenter
+  # Wayland tools
+  wl-clipboard     # copiar/pegar
+  wlr-randr        # gestionar monitores
+  grim slurp       # capturas de pantalla
+  wl-gammactl      # brillo color
+  waybar           # barra superior
+  wofi             # launcher de apps
+  rofi    # alternativa a wofi
+fastfetch
+  # Utilidades
+  kitty            # terminal
+  brightnessctl
+  git
+  btop
+  cava
+  hypr
+ themechanger
+  libsForQt5.qt5ct
+  qt6Packages.qt6ct
+  swappy
+  wallust
+  wlogout
+  vscode
+  waydroid
+  #vscode.fhs
+  unzip
+  nwg-look
+  imagemagick
+   wasistlos
+   pavucontrol
+   polkit_gnome
+   mako
+   swww
+    swaylock-effects
+  gnutar
+  nodejs_20
+  mpv
+  jq
+  wezterm
+   ledger-live-desktop
+    appimage-run
+    snapper
+    glances
+    
+  
+  bc
+  libnotify
+  #  vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+  #  wget
+  ];
+ boot.blacklistedKernelModules = [ "nouveau" "amdgpu" "radeon" ];
+
+    services = {
+    udev.packages = with pkgs; [
+      ledger-udev-rules
+
+      # potentially even more if you need them
+    ];
+  };
+xdg.portal = {
+  enable = true;
+  config.common.default = "hyprland";
+  extraPortals = [
+    pkgs.xdg-desktop-portal-hyprland
+    pkgs.kdePackages.xdg-desktop-portal-kde
+  ];
+};
+
+ security.pam.services.login.kwallet.enable = true;
+security.pam.services.sddm.kwallet.enable = true;
+
+ fonts.packages = with pkgs; [
+
+    noto-fonts
+    fira-code
+  noto-fonts-cjk-sans
+    jetbrains-mono
+    font-awesome
+   #(nerdfonts.override { fonts = [ "JetBrainsMono" ]; })
+    #pkgs.nerd-fonts.JetBrains-Mono
+    nerd-fonts.jetbrains-mono
+  ];
+
+    programs = {
+        thunar.enable = true;
+    thunar.plugins = with pkgs.xfce; [
+      exo
+      mousepad
+      thunar-archive-plugin
+      thunar-volman
+      tumbler
+    ];
+
+    zsh = {
+      enable = true;
+      enableCompletion = true;
+      autosuggestions.enable = true;
+      syntaxHighlighting.enable = true;
+      promptInit = "source ${pkgs.zsh-powerlevel10k}/share/zsh-powerlevel10k/powerlevel10k.zsh-theme";
+      ohMyZsh = {
+        enable = true;
+        plugins = [ "git"   ];
+        theme = "robbyrussell";
+      };
+
+    };
+     };
+
+# raíz en @
+fileSystems."/" = {
+  device = "/dev/disk/by-uuid/1cc96463-3e86-4072-8d33-a5fecf439a9a";
+  fsType = "btrfs";
+  options = [ "subvol=@" "compress=zstd" "noatime" "space_cache=v2"   ];
+};
+
+# /home en @home
+fileSystems."/home" = {
+  device = "/dev/disk/by-uuid/1cc96463-3e86-4072-8d33-a5fecf439a9a";
+  fsType = "btrfs";
+  options = [ "subvol=@home" "compress=zstd" "noatime"   ];
+};
+
+# opcional: proyectos en subvol separado
+fileSystems."/home/angel/proyectos" = {
+  device = "/dev/disk/by-uuid/1cc96463-3e86-4072-8d33-a5fecf439a9a";
+  fsType = "btrfs";
+  options = [ "subvol=@proyectos" "compress=zstd" "noatime" ];
+};
+
+# Configuración de Snapper para /home
+# Configuración de Snapper para /home
+services.snapper = {
+  # Activa los timers de systemd que hacen las copias automáticas
+  snapshotInterval = "hourly";  # lanza snapper-timeline cada hora
+  cleanupInterval  = "1d";      # lanza snapper-cleanup una vez al día
+
+  configs = {
+    root = {
+      # Snapshots de la raíz (@ montado en /)
+      SUBVOLUME        = "/";
+      ALLOW_USERS      = [ "angel" ];  # para poder hacer `snapper list` sin sudo
+      TIMELINE_CREATE  = true;
+      TIMELINE_CLEANUP = true;
+
+      # Límites de timeline (ajusta a tu gusto)
+      TIMELINE_LIMIT_HOURLY  = "4";
+      TIMELINE_LIMIT_DAILY   = "7";
+      TIMELINE_LIMIT_WEEKLY  = "0";
+      TIMELINE_LIMIT_MONTHLY = "0";
+      TIMELINE_LIMIT_YEARLY  = "0";
+    };
+  };
+};
+
+
+fileSystems."/.snapshots" = {
+  device = "/dev/disk/by-uuid/1cc96463-3e86-4072-8d33-a5fecf439a9a";
+  fsType = "btrfs";
+  options = [ "subvol=@/.snapshots" "compress=zstd" "noatime" ];
+};
+
+  # Configuración de ZramSwap
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 25;   # ~16 GB efectivos; ajusta 10–25%
+
+  };
+
+  swapDevices = [ ];
+
+
+  # Open ports in the firewall.
+  # networking.firewall.allowedTCPPorts = [ ... ];
+  # networking.firewall.allowedUDPPorts = [ ... ];
+  # Or disable the firewall altogether.
+  # networking.firewall.enable = false;
+
+  # This value determines the NixOS release from which the default
+  # settings for stateful data, like file locations and database versions
+  # on your system were taken. It's perfectly fine and recommended to leave
+  # this value at the release version of the first install of this system.
+  # Before changing this value read the documentation for this option
+  # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
+  system.stateVersion = "25.05"; # Did you read the comment?
+
+  hardware.ledger.enable = true;
+
+  # NVIDIA Container Toolkit para Stable Diffusion
+  hardware.nvidia-container-toolkit.enable = true;
+  
+  virtualisation.podman = {
+    enable = true;
+    enableNvidia = true;
+  };
+  virtualisation.waydroid.enable = true;
+  nix.settings = {
+  max-jobs = 3;
+  cores = 3;
+};
+}
